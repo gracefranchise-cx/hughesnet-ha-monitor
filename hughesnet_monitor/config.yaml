@@ -1,0 +1,15 @@
+name: HughesNet Sandbox Monitor
+version: '0.2.1'
+slug: hughesnet_sandbox_monitor
+description: Read-only HT2000W diagnostics
+arch: [aarch64, amd64]
+startup: application
+boot: manual
+init: false
+services: [mqtt:need]
+options:
+  modem_host: '192.168.0.1'
+  cleanup_only: false
+schema:
+  modem_host: str
+  cleanup_only: bool
